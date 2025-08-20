@@ -1,0 +1,109 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #1f2a44, #16202b);
+    color: #f1f1f1;
+    transition: background 0.4s, color 0.4s;
+}
+
+body.light {
+    background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+    color: #222;
+}
+
+.container {
+    width: 420px;
+    padding: 30px 40px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    transition: background 0.4s, box-shadow 0.4s;
+}
+
+#heading{
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    background: linear-gradient(90deg, #ff416c, #ff4b2b);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+#counter {
+    font-size: 48px;
+    font-weight: 600;
+    margin-bottom: 30px;
+    transition: color 0.3s;
+}
+
+.buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.btn {
+    padding: 12px 28px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    font-weight: 500;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.25);
+    transition: all 0.3s ease;
+}
+
+#increment { background: linear-gradient(135deg, #43e97b, #38f9d7); color: #fff; }
+#decrement { background: linear-gradient(135deg, #ff6a6a, #ff0000); color: #fff; }
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+#themeToggle {
+    margin-top: 25px;
+    padding: 10px 25px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    background: #fff;
+    color: #333;
+    font-weight: 500;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+#themeToggle:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+body.light .container {
+    background: rgba(255, 255, 255, 0.6);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+body.light .btn#increment {
+    background: linear-gradient(135deg, #3fc1aa, #2ab7ca);
+}
+
+body.light .btn#decrement {
+    background: linear-gradient(135deg, #ff7b7b, #ff4b4b);
+}
+
+body.light #themeToggle {
+    background: #333;
+    color: #fff;
+}
